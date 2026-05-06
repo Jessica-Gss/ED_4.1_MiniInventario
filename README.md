@@ -1,32 +1,26 @@
-# MiniInventario
+\# MiniInventario
 
 Aplicación de consola en Java para practicar Git y GitHub.
 
-## Requisitos
-
-* Java
-IntelliJ IDEA
-Git
-
-## Ejecución
-
-Abrir el proyecto en IntelliJ IDEA y ejecutar la clase Main.
 
 
+\## Requisitos
 
-\## Estructura del proyecto
+\- Java
 
-src/Main.java: clase principal de la aplicación.
+\- IntelliJ IDEA
 
-docs/plan.md: nota breve con la finalidad del proyecto.
-
-.gitignore: exclusiones de archivos no necesarios.
-
-README.md: documentación básica del proyecto.
+\- Git
 
 
 
-\## Nota de verificación
+\## Uso del programa
 
-Este cambio se ha realizado desde una copia clonada del repositorio.
+1\. Ejecuta MiniInventario.
+
+2\. Elige entre añadir, listar o buscar productos.
+
+3\. La nueva opción de búsqueda permite localizar un producto por nombre.
+
+4\. Si el producto existe, el sistema lo indica por pantalla.
 
